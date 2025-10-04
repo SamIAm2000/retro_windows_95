@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Windows 95 UI Kit Demo</title>
+    <meta name="description" content="Simple demo of Windows 95 UI Kit with a card component">
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <!-- Windows 95 UI Kit CSS -->
+    <link rel="stylesheet" href="css/w95.css">
+    <style>
+        body {
+            font-family: 'Windows 95', 'MS Sans Serif', sans-serif;
+            background-color: #008081;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row justify-content-center mt-5">
+            <div class="col-md-3">
+                <!-- Windows 95 Card using official library classes -->
+                <div class="card card-tertiary">
+                    <div class="card-header">
+                        <span>Error</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-text">Fail</p>
+                        <div class="d-flex justify-content-end mt-3">
+                            <button class="btn btn-sm btn-primary border-dark" type="button">
+                                <span class="btn-text">OK</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery and Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Windows 95 UI Kit JS -->
+    <script src="js/w95.js"></script>
+</body>
+</html>
